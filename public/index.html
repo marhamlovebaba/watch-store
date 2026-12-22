@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch Store</title><meta name="description" content="Shop watches online with secure card checkout.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/" id="brand">Watch Store</a>
+<button class="btn" id="openCart">Cart (<span id="count">0</span>)</button></div></header>
+<main class="wrap">
+<section class="hero"><h1 id="tagline"></h1></section>
+<div class="tools"><input id="search" type="search" placeholder="Search watches" aria-label="Search watches">
+<select id="category" aria-label="Category"><option value="">All watches</option></select>
+<select id="sort" aria-label="Sort"><option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+<section class="grid" id="grid" aria-live="polite"></section>
+</main>
+<footer><div class="wrap"><a href="policies.html">Shipping, returns and privacy</a> &middot; <span id="email"></span></div></footer>
+<dialog id="cart" aria-labelledby="cartTitle"><div class="cart">
+<div class="row"><h2 id="cartTitle" style="margin:0">Your cart</h2><button class="close" id="closeCart" aria-label="Close cart">&times;</button></div>
+<div id="lines"></div><p class="error" id="error" role="alert"></p><button class="btn" id="pay">Pay securely</button></div></dialog>
+<script src="app.js" type="module"></script>
+</body></html>

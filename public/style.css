@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+:root{--ink:#16202b;--muted:#5b6673;--line:#dfe3e8;--bg:#f5f6f8;--accent:#0b4f7d}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #58a6d6;outline-offset:2px}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px}
+.brand{font-weight:750;font-size:1.15rem;text-decoration:none}
+.btn{background:var(--ink);color:#fff;border:0;border-radius:8px;padding:11px 18px;cursor:pointer}
+.btn:hover{background:var(--accent)}.btn:disabled{background:#89929d;cursor:not-allowed}
+.hero{padding:48px 0 28px}.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;margin:0;max-width:14ch;text-wrap:balance}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.tools input,.tools select{padding:11px 12px;border:1px solid #b9c1ca;border-radius:8px;background:#fff}
+.tools input{flex:1 1 220px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:20px;padding-bottom:56px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.photo{background:#e9edf1;height:230px;display:grid;place-items:center}.photo svg{height:200px}
+.photo img{width:100%;height:100%;object-fit:cover}
+.info{padding:16px;display:flex;flex-direction:column;flex:1}.info h2{font-size:1.1rem;margin:0}
+.info p{color:var(--muted);margin:4px 0 16px}.buy{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px}
+dialog{border:0;padding:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(420px,100%);max-width:none;color:var(--ink)}
+dialog::backdrop{background:#0f172a80}.cart{padding:20px;min-height:100%;display:flex;flex-direction:column}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row small{display:block;color:var(--muted)}.qty{display:flex;align-items:center;gap:10px}
+.qty button,.close{width:36px;height:36px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+.cart .btn{width:100%;margin-top:18px}.error{color:#a61b1b;min-height:1.5em;margin:10px 0 0}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);background:#fff}
+.text{max-width:680px;padding-top:48px;padding-bottom:72px}

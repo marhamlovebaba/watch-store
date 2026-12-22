@@ -1,0 +1,14 @@
+{
+  "storeName": "My Watch Store",
+  "tagline": "Watches made for every day.",
+  "contactEmail": "CHANGE-ME@example.com",
+  "currency": "usd",
+  "shipTo": ["US"],
+  "shippingCents": 1000,
+  "products": [
+    { "id": "classic", "name": "Classic Silver", "category": "Dress", "priceCents": 12900, "inStock": true, "image": "", "caseColor": "#aab4c0", "dialColor": "#f8fafc", "strapColor": "#7c4a2d", "description": "Steel case with a brown leather strap." },
+    { "id": "midnight", "name": "Midnight Black", "category": "Everyday", "priceCents": 15900, "inStock": true, "image": "", "caseColor": "#30343b", "dialColor": "#14171c", "strapColor": "#23262c", "description": "Black case with a black mesh strap." },
+    { "id": "ocean", "name": "Ocean Diver", "category": "Sport", "priceCents": 19900, "inStock": true, "image": "", "caseColor": "#8f9baa", "dialColor": "#0b4f7d", "strapColor": "#123a56", "description": "Blue dial with a rubber strap." },
+    { "id": "field", "name": "Field Green", "category": "Everyday", "priceCents": 13900, "inStock": true, "image": "", "caseColor": "#7f858c", "dialColor": "#3c5140", "strapColor": "#5d6347", "description": "Green dial with a canvas strap." }
+  ]
+}
